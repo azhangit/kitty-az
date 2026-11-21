@@ -198,10 +198,10 @@ export default function Contact() {
                                             Adopt from us
                                         </h4>
                                         <a
-                                            href="tel:+971557641252"
+                                            href="tel:+971585818608"
                                             className="text-gray-500 hover:text-gray-700 transition"
                                         >
-                                            +971 55 764 1252
+                                            +971 58 581 8608
                                         </a>
                                         <p className="text-gray-400 text-xs mt-1">
                                             We do not adopt or foster cats
@@ -373,7 +373,7 @@ export default function Contact() {
                             Emergency: +971 58 581 8608
                         </a>
                         <a
-                            href="tel:+971557641252"
+                            href="tel:+971585818608"
                             className="inline-flex items-center justify-center gap-2 bg-white border-2 border-transparent text-gray-800 font-bold px-10 py-4 rounded-full shadow-sm hover:shadow-md transition"
                         >
                             <svg
@@ -392,7 +392,7 @@ export default function Contact() {
                                     strokeLinejoin="round"
                                 />
                             </svg>
-                            Adopt from us: +971 55 764 1252
+                            Adopt from us: +971 58 581 8608
                         </a>
                     </div>
                 </div>
